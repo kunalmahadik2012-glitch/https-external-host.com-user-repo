@@ -1,1 +1,0 @@
-Temporary connector write-permission check for the OSTELO website branch. This file can be removed after verification.

@@ -17,3 +17,16 @@ This is a static HTML/CSS/JavaScript project suitable for GitHub Pages. Keep the
 
 ## Privacy
 Do not add private financial information, investor terms, JV agreements, credentials, customer records or API keys to this public repository.
+
+
+## Technical audit — 24 December 2026
+
+- The website source is present on `feature/ostelo-website`; the default `main` branch still contains only the starter README. Keep the website on the feature branch until reviewed and approved.
+- Added social-sharing metadata and a local SVG favicon.
+- Updated the embedded map query to use the listed property address. Verify the resulting pin in Google Maps before launch; an address search is not proof of the exact entrance.
+- Corrected the mobile navigation Escape-key behaviour so focus returns to the menu button.
+- Added visible keyboard-focus styles.
+- Removed the enquiry-section location button because it did not initiate an enquiry. Booking email and WhatsApp remain intentionally unpublished until verified.
+- Stock photography remains in use and must be replaced with approved OSTELO property photographs or clearly approved illustrative images.
+- Canonical URL, sitemap and production social-image metadata remain pending until the production domain and approved image are known.
+- No financial, investor or JV information was added.
